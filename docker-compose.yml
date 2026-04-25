@@ -1,0 +1,7 @@
+services:
+  passgen:
+    build: .
+    container_name: passgen
+    restart: unless-stopped
+    ports:
+      - "3041:8080"
